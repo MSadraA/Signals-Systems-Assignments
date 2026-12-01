@@ -45,7 +45,6 @@ lastBBox = [];
 while hasFrame(vidReader)
     currFrame = readFrame(vidReader);
     
-    % Image Stabilization
     currGray = rgb2gray(currFrame);
     
     % Foreground Extraction
